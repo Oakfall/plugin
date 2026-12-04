@@ -1,3 +1,26 @@
+<!-- markframe:start -->
+<p align="center">
+  <img src="./brand/readme/hero.svg" width="100%" alt="Header"/>
+</p>
+
+<p align="center">
+  <a href="docs/spec.md"><img src="./brand/readme/nav-vault-spec.svg" alt="Vault Spec"/></a>&nbsp;
+  <a href="docs/architecture.md"><img src="./brand/readme/nav-architecture.svg" alt="Architecture"/></a>&nbsp;
+  <a href="ROADMAP.md"><img src="./brand/readme/nav-roadmap.svg" alt="Roadmap"/></a>&nbsp;
+  <a href="docs/PHASES.md"><img src="./brand/readme/nav-phase-ledger.svg" alt="Phase Ledger"/></a>
+</p>
+
+<p align="center">
+  <a href="#modules"><img src="./brand/readme/card-binder-snapshots-corkboard.svg" width="48.8%" alt="Binder, Snapshots &amp; Corkboard"/></a>&nbsp;
+  <a href="docs/spec.md"><img src="./brand/readme/card-vault-spec-compatibility.svg" width="48.8%" alt="Vault Spec &amp; Compatibility"/></a>
+  <br/>
+  <a href="docs/architecture.md"><img src="./brand/readme/card-architecture-threat-model.svg" width="48.8%" alt="Architecture &amp; Threat Model"/></a>&nbsp;
+  <a href="docs/PHASES.md"><img src="./brand/readme/card-programs-hosts-phases.svg" width="48.8%" alt="Programs, Hosts &amp; Phases"/></a>
+</p>
+
+---
+<!-- markframe:end -->
+
 # Oakfall
 
 **The Obsidian connector for Oakfall.** The binder and the other writing functions, in Obsidian's own look, on a vault the [Oakfall app](https://oakfall.app/) also opens. One plugin, one settings page, every module switchable, and everything stored as Markdown, frontmatter, and git commits you can read with nothing installed. It does not restyle Obsidian.
