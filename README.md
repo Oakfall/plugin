@@ -1,21 +1,21 @@
 <!-- markframe:start -->
 <p align="center">
-  <img src="./brand/readme/hero.svg" width="100%" alt="Header"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/hero.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/hero-light.svg"/><img src="./brand/readme/hero.svg" width="100%" alt="Oakfall Plugin -- Long-form modules. In Obsidian's own look."/></picture>
 </p>
 
 <p align="center">
-  <a href="docs/spec.md"><img src="./brand/readme/nav-vault-spec.svg" alt="Vault Spec"/></a>&nbsp;
-  <a href="docs/architecture.md"><img src="./brand/readme/nav-architecture.svg" alt="Architecture"/></a>&nbsp;
-  <a href="ROADMAP.md"><img src="./brand/readme/nav-roadmap.svg" alt="Roadmap"/></a>&nbsp;
-  <a href="docs/PHASES.md"><img src="./brand/readme/nav-phase-ledger.svg" alt="Phase Ledger"/></a>
+  <a href="docs/spec.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-vault-spec.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-vault-spec-light.svg"/><img src="./brand/readme/nav-vault-spec.svg" alt="Vault Spec"/></picture></a>&nbsp;
+  <a href="docs/architecture.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-architecture.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-architecture-light.svg"/><img src="./brand/readme/nav-architecture.svg" alt="Architecture"/></picture></a>&nbsp;
+  <a href="ROADMAP.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-roadmap.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-roadmap-light.svg"/><img src="./brand/readme/nav-roadmap.svg" alt="Roadmap"/></picture></a>&nbsp;
+  <a href="docs/PHASES.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-phase-ledger.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-phase-ledger-light.svg"/><img src="./brand/readme/nav-phase-ledger.svg" alt="Phase Ledger"/></picture></a>
 </p>
 
 <p align="center">
-  <a href="#modules"><img src="./brand/readme/card-binder-snapshots-corkboard.svg" width="48.8%" alt="Binder, Snapshots &amp; Corkboard"/></a>&nbsp;
-  <a href="docs/spec.md"><img src="./brand/readme/card-vault-spec-compatibility.svg" width="48.8%" alt="Vault Spec &amp; Compatibility"/></a>
+  <a href="#modules"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-binder-snapshots-corkboard.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-binder-snapshots-corkboard-light.svg"/><img src="./brand/readme/card-binder-snapshots-corkboard.svg" width="48.8%" alt="Binder, Snapshots &amp; Corkboard"/></picture></a>&nbsp;
+  <a href="docs/spec.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-vault-spec-compatibility.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-vault-spec-compatibility-light.svg"/><img src="./brand/readme/card-vault-spec-compatibility.svg" width="48.8%" alt="Vault Spec &amp; Compatibility"/></picture></a>
   <br/>
-  <a href="docs/architecture.md"><img src="./brand/readme/card-architecture-threat-model.svg" width="48.8%" alt="Architecture &amp; Threat Model"/></a>&nbsp;
-  <a href="docs/PHASES.md"><img src="./brand/readme/card-programs-hosts-phases.svg" width="48.8%" alt="Programs, Hosts &amp; Phases"/></a>
+  <a href="docs/architecture.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-architecture-threat-model.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-architecture-threat-model-light.svg"/><img src="./brand/readme/card-architecture-threat-model.svg" width="48.8%" alt="Architecture &amp; Threat Model"/></picture></a>&nbsp;
+  <a href="docs/PHASES.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-programs-hosts-phases.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-programs-hosts-phases-light.svg"/><img src="./brand/readme/card-programs-hosts-phases.svg" width="48.8%" alt="Programs, Hosts &amp; Phases"/></picture></a>
 </p>
 
 ---
@@ -25,40 +25,27 @@
 
 **The Obsidian connector for Oakfall.** The binder and the other writing functions, in Obsidian's own look, on a vault the [Oakfall app](https://oakfall.app/) also opens. One plugin, one settings page, every module switchable, and everything stored as Markdown, frontmatter, and git commits you can read with nothing installed. It does not restyle Obsidian.
 
-> Status: pre-release. The [importer](https://github.com/oakfall/scrivener-to-obsidian) is feature complete for v0.1. The plugin core and the first module, Map, build and pass their tests; nothing is published yet. Watch the repo or open a discussion if you write long-form in Obsidian and want in early.
+> Status: pre-release. The [importer](https://github.com/oakfall/scrivener-to-obsidian) is feature complete for v0.1. The plugin core and six modules (Binder, Snapshots, Inspector, Timeline, Map, and Gall lookup) build and pass their tests; nothing is published yet. Watch the repo or open a discussion if you write long-form in Obsidian and want in early.
 
 ## What changes when you install it
 
-```mermaid
-flowchart LR
-    subgraph before["Obsidian today"]
-        direction TB
-        b1["File tree"]
-        b2["Properties panel"]
-        b3["Git plugin: raw commits"]
-        b4["Kanban + Canvas + Timeline plugins, each with its own fields"]
-        b5["Longform compile to Markdown"]
-    end
-    subgraph after["Obsidian with Oakfall"]
-        direction TB
-        a1["Binder: ordered manuscript, drag to reorder"]
-        a2["Inspector: synopsis, label, status, notes, attachments"]
-        a3["Snapshots: named per document, side-by-side compare, safe restore"]
-        a4["Corkboard as grid, kanban, or label threads, one set of fields"]
-        a5["Compile presets to docx, pdf, epub, Markdown"]
-    end
-    b1 --> a1
-    b2 --> a2
-    b3 --> a3
-    b4 --> a4
-    b5 --> a5
-```
+<!-- markframe:block:plugin-before-after:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/table-plugin-before-after.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/table-plugin-before-after-light.svg"/><img src="./brand/readme/table-plugin-before-after.svg" width="100%" alt="TABLE 1 — WHAT CHANGES WHEN YOU INSTALL THE OAKFALL CONNECTOR IN OBSIDIAN"/></picture>
+</p>
+<!-- markframe:block:plugin-before-after:end -->
 
 Uninstall it and every one of those is still there in plain form: the order is in the file names, the metadata is in frontmatter, the snapshots are plain copies in a folder or ordinary git commits, your choice.
 
 Oakfall does not sync. iCloud, Dropbox, Obsidian Sync, Syncthing, or a git remote all keep working, and snapshot history travels with the vault to every device. Details in [Sync and history](docs/sync-and-history.md).
 
 ## Where things are going
+
+<!-- markframe:block:plugin-phase-table:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/table-plugin-phase-table.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/table-plugin-phase-table-light.svg"/><img src="./brand/readme/table-plugin-phase-table.svg" width="100%" alt="TABLE 2 — DELIVERY STATE FROM DOCS/PHASES.MD · PRE-RELEASE"/></picture>
+</p>
+<!-- markframe:block:plugin-phase-table:end -->
 
 [Programs](docs/programs.md) names the product lines and what in each is open or paid. [Hosts](docs/hosts.md) draws the line between Oakfall and the program it runs inside. [The roadmap](ROADMAP.md) tells the story by release. [The ledger](docs/PHASES.md) is the delivery state.
 
@@ -73,26 +60,19 @@ Oakfall does not sync. iCloud, Dropbox, Obsidian Sync, Syncthing, or a git remot
 
 ## How it is built
 
-```mermaid
-flowchart TB
-    spec[("Vault spec<br/>frontmatter + layout + commit format")]
-    importer["scriv2obsidian<br/>Go, stdlib only"]
-    core["Plugin core<br/>spec reader/writer, project registry, git adapter, module loader"]
-    subgraph modules["Modules, each optional"]
-        snap["Snapshots"]
-        insp["Inspector"]
-        bind["Binder"]
-        cork["Corkboard: grid, kanban, threads"]
-        res["Research"]
-        map["Map: flat, relief"]
-        cast["Cast"]
-        comp["Compile"]
-        targ["Targets"]
-    end
-    importer -- writes --> spec
-    spec -- read/write --> core
-    core --> snap & insp & bind & cork & res & map & cast & comp & targ
-```
+<!-- markframe:block:plugin-architecture:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/diagram-plugin-architecture.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/diagram-plugin-architecture-light.svg"/><img src="./brand/readme/diagram-plugin-architecture.svg" width="100%" alt="MODULAR PLUGIN ARCHITECTURE -- OPTIONAL MODULES / PLUGIN CORE / VAULT SPEC V1"/></picture>
+</p>
+<!-- markframe:block:plugin-architecture:end -->
+
+<!-- markframe:block:plugin-rules-callout:start -->
+<p align="center">
+  <a href="docs/architecture.md">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/callout-plugin-rules-callout.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/callout-plugin-rules-callout-light.svg"/><img src="./brand/readme/callout-plugin-rules-callout.svg" width="100%" alt="FOUR DESIGN RULES: Files are the product — zero database, zero telemetry, zero shell strings"/></picture>
+  </a>
+</p>
+<!-- markframe:block:plugin-rules-callout:end -->
 
 Four rules hold the whole thing together:
 
