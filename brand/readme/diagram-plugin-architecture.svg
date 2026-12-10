@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="319" rx="10" fill="#111a12" stroke="#29382a" stroke-opacity="0.55"/>
+  <g transform="translate(20, 16)">
+    <rect x="0.5" y="0.5" width="819" height="34" rx="6" fill="#1e2e1f" stroke="#29382a"/>
+    <text x="14" y="21" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">MODULAR PLUGIN ARCHITECTURE</text>
+    <text x="806" y="21" text-anchor="end" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">CORE NEVER IMPORTS A MODULE</text>
+    <rect x="0.5" y="48.5" width="819" height="53" rx="6" fill="#1e2e1f" fill-opacity="0.55" stroke="#29382a"/>
+    <rect x="0.5" y="56" width="2.5" height="38" rx="1" fill="#9cc78a"/>
+    <text x="16" y="71" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">OPTIONAL MODULES</text>
+    <text x="16" y="88" fill="#798c73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Switch any off cleanly</text>
+    <line x1="160" y1="58" x2="160" y2="92" stroke="#29382a" stroke-width="1"/>
+    <rect x="733.5" y="64.5" width="72" height="21" rx="10.5" fill="#18241a" stroke="#29382a"/>
+    <text x="769.5" y="78.5" text-anchor="middle" fill="#9cc78a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">9 MODULES</text>
+    <rect x="174.5" y="59.5" width="174.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="261.5" y="79" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Binder · Inspector</text>
+    <rect x="359.5" y="59.5" width="174.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="446.5" y="79" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Snapshots · Corkboard</text>
+    <rect x="544.5" y="59.5" width="174.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="631.5" y="79" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Map · Cast · Compile</text>
+    <line x1="302" y1="104" x2="302" y2="115" stroke="#3d563f" stroke-width="1.2"/>
+    <polygon points="298.5,114 305.5,114 302,119" fill="#798c73"/>
+    <line x1="455" y1="104" x2="455" y2="115" stroke="#3d563f" stroke-width="1.2"/>
+    <polygon points="451.5,114 458.5,114 455,119" fill="#798c73"/>
+    <line x1="608" y1="104" x2="608" y2="115" stroke="#3d563f" stroke-width="1.2"/>
+    <polygon points="604.5,114 611.5,114 608,119" fill="#798c73"/>
+    <rect x="0.5" y="120.5" width="819" height="53" rx="6" fill="#1e2e1f" fill-opacity="0.55" stroke="#29382a"/>
+    <rect x="0.5" y="128" width="2.5" height="38" rx="1" fill="#9fd4a6"/>
+    <text x="16" y="143" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">PLUGIN CORE</text>
+    <text x="16" y="160" fill="#798c73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Host interface boundary</text>
+    <line x1="160" y1="130" x2="160" y2="164" stroke="#29382a" stroke-width="1"/>
+    <rect x="738.5" y="136.5" width="67" height="21" rx="10.5" fill="#18241a" stroke="#29382a"/>
+    <text x="772.0" y="150.5" text-anchor="middle" fill="#9fd4a6" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">NO SHELL</text>
+    <rect x="174.5" y="131.5" width="129.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="239.0" y="151" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Spec I/O</text>
+    <rect x="314.5" y="131.5" width="129.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="379.0" y="151" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Project registry</text>
+    <rect x="454.5" y="131.5" width="129.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="519.0" y="151" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Git argv adapter</text>
+    <rect x="594.5" y="131.5" width="129.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="659.0" y="151" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Module loader</text>
+    <line x1="302" y1="176" x2="302" y2="187" stroke="#3d563f" stroke-width="1.2"/>
+    <polygon points="298.5,186 305.5,186 302,191" fill="#798c73"/>
+    <line x1="455" y1="176" x2="455" y2="187" stroke="#3d563f" stroke-width="1.2"/>
+    <polygon points="451.5,186 458.5,186 455,191" fill="#798c73"/>
+    <line x1="608" y1="176" x2="608" y2="187" stroke="#3d563f" stroke-width="1.2"/>
+    <polygon points="604.5,186 611.5,186 608,191" fill="#798c73"/>
+    <rect x="0.5" y="192.5" width="819" height="53" rx="6" fill="#1e2e1f" fill-opacity="0.55" stroke="#29382a"/>
+    <rect x="0.5" y="200" width="2.5" height="38" rx="1" fill="#7eb89a"/>
+    <text x="16" y="215" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">VAULT SPEC V1</text>
+    <text x="16" y="232" fill="#798c73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Shared disk contract</text>
+    <line x1="160" y1="202" x2="160" y2="236" stroke="#29382a" stroke-width="1"/>
+    <rect x="727.5" y="208.5" width="78" height="21" rx="10.5" fill="#18241a" stroke="#29382a"/>
+    <text x="766.5" y="222.5" text-anchor="middle" fill="#7eb89a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">APACHE-2.0</text>
+    <rect x="174.5" y="203.5" width="172.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="260.5" y="223" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">YAML frontmatter</text>
+    <rect x="357.5" y="203.5" width="172.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="443.5" y="223" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Ordered folder tree</text>
+    <rect x="540.5" y="203.5" width="172.0" height="31" rx="5" fill="#18241a" stroke="#3d563f"/>
+    <text x="626.5" y="223" text-anchor="middle" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">scriv2obsidian</text>
+    <line x1="0" y1="256.5" x2="820" y2="256.5" stroke="#29382a" stroke-width="1"/>
+    <text x="14" y="278" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">FIG 1 — OPTIONAL MODULES COMMUNICATE ONLY THROUGH THE OPEN VAULT SPEC</text>
+  </g>
+</svg>

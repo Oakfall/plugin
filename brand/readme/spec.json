@@ -17,11 +17,29 @@
     "amber": "#c9b97a",
     "coral": "#d99284"
   },
+  "light_palette": "warm-paper",
+  "light_palette_overrides": {
+    "bg": "#f1f4ec",
+    "card": "#fafcf7",
+    "subcard": "#e6ece0",
+    "chip": "#e1ead9",
+    "border": "#d5ddcd",
+    "border_light": "#b9c5b0",
+    "fg": "#1c261b",
+    "muted": "#4c5948",
+    "dim": "#525f4e",
+    "cyan": "#2f6a3f",
+    "blue": "#3b6654",
+    "violet": "#3a6338",
+    "teal": "#2a5d3b",
+    "amber": "#735912",
+    "coral": "#9c3a2e"
+  },
   "attribution": false,
   "divider": true,
   "hero": {
     "wordmark": "Oakfall Plugin",
-    "eyebrow": "OBSIDIAN CONNECTOR  \u00b7  APACHE-2.0",
+    "eyebrow": "OBSIDIAN CONNECTOR  ·  APACHE-2.0",
     "mark": {
       "svg_file": "../oakfall-mark.svg",
       "fill": "#e6eee0",
@@ -67,7 +85,7 @@
         "title": "VIEWS",
         "sub": "9 panes"
       },
-      "status": "no restyle \u00b7 files are the product",
+      "status": "no restyle · files are the product",
       "status_accent": "teal"
     }
   },
@@ -95,7 +113,7 @@
   ],
   "cards": [
     {
-      "eyebrow": "WRITING WORKFLOW  \u00b7  9 MODULES",
+      "eyebrow": "WRITING WORKFLOW  ·  9 MODULES",
       "title": "Binder, Snapshots & Corkboard",
       "accent": "cyan",
       "url": "#modules",
@@ -106,7 +124,7 @@
       "footer": "EVERY MODULE SWITCHABLE"
     },
     {
-      "eyebrow": "CONTRACT  \u00b7  HUMAN-READABLE",
+      "eyebrow": "CONTRACT  ·  HUMAN-READABLE",
       "title": "Vault Spec & Compatibility",
       "accent": "teal",
       "url": "docs/spec.md",
@@ -114,10 +132,10 @@
         "Versioned frontmatter, folder order, and snapshot",
         "commit trailers; unknown fields always preserved."
       ],
-      "footer": "DOCS/SPEC.MD  \u00b7  DOCS/SYNC-AND-HISTORY.MD"
+      "footer": "DOCS/SPEC.MD  ·  DOCS/SYNC-AND-HISTORY.MD"
     },
     {
-      "eyebrow": "SECURITY  \u00b7  LOCAL ONLY",
+      "eyebrow": "SECURITY  ·  LOCAL ONLY",
       "title": "Architecture & Threat Model",
       "accent": "blue",
       "url": "docs/architecture.md",
@@ -128,7 +146,7 @@
       "footer": "NO SYNC LOCK-IN"
     },
     {
-      "eyebrow": "OPEN CORE  \u00b7  BOUNDARIES",
+      "eyebrow": "OPEN CORE  ·  BOUNDARIES",
       "title": "Programs, Hosts & Phases",
       "accent": "amber",
       "url": "docs/PHASES.md",
@@ -136,7 +154,123 @@
         "Draws the line between public connector modules",
         "and optional paid tools; tracks delivery state."
       ],
-      "footer": "DOCS/PROGRAMS.MD  \u00b7  ROADMAP.MD"
+      "footer": "DOCS/PROGRAMS.MD  ·  ROADMAP.MD"
     }
-  ]
+  ],
+  "blocks": {
+    "plugin-before-after": {
+      "type": "table",
+      "variant": "booktabs",
+      "caption": "TABLE 1 — WHAT CHANGES WHEN YOU INSTALL THE OAKFALL CONNECTOR IN OBSIDIAN",
+      "columns": [
+        { "label": "Obsidian Today", "style": "dim" },
+        { "label": "Obsidian with Oakfall", "style": "sans" },
+        { "label": "On Disk", "align": "right", "style": "status" }
+      ],
+      "rows": [
+        [
+          "File tree",
+          "Binder: ordered manuscript, drag to reorder",
+          { "text": "FILE NAMES / ORDER", "accent": "cyan" }
+        ],
+        [
+          "Properties panel",
+          "Inspector: synopsis, label, status, notes, attachments",
+          { "text": "FRONTMATTER", "accent": "teal" }
+        ],
+        [
+          "Git plugin (raw commits)",
+          "Snapshots: named per scene, compare, safe restore",
+          { "text": "FILES OR GIT", "accent": "blue" }
+        ],
+        [
+          "Separate Kanban + Canvas + Timeline",
+          "Corkboard as grid, kanban, or label / date threads",
+          { "text": "ONE FIELD SET", "accent": "cyan" }
+        ],
+        [
+          "Longform compile to Markdown",
+          "Compile presets to docx, pdf, epub, Markdown",
+          { "text": "MD UNTOUCHED", "accent": "teal" }
+        ]
+      ]
+    },
+    "plugin-architecture": {
+      "type": "diagram",
+      "variant": "layers",
+      "title": "MODULAR PLUGIN ARCHITECTURE",
+      "meta": "CORE NEVER IMPORTS A MODULE",
+      "caption": "FIG 1 — OPTIONAL MODULES COMMUNICATE ONLY THROUGH THE OPEN VAULT SPEC",
+      "layers": [
+        {
+          "label": "OPTIONAL MODULES",
+          "sub": "Switch any off cleanly",
+          "accent": "cyan",
+          "items": ["Binder · Inspector", "Snapshots · Corkboard", "Map · Cast · Compile"],
+          "tag": "9 MODULES"
+        },
+        {
+          "label": "PLUGIN CORE",
+          "sub": "Host interface boundary",
+          "accent": "teal",
+          "items": ["Spec I/O", "Project registry", "Git argv adapter", "Module loader"],
+          "tag": "NO SHELL"
+        },
+        {
+          "label": "VAULT SPEC V1",
+          "sub": "Shared disk contract",
+          "accent": "blue",
+          "items": ["YAML frontmatter", "Ordered folder tree", "scriv2obsidian"],
+          "tag": "APACHE-2.0"
+        }
+      ]
+    },
+    "plugin-rules-callout": {
+      "type": "callout",
+      "variant": "notice",
+      "kind": "important",
+      "badge": "FOUR DESIGN RULES",
+      "title": "Files are the product — zero database, zero telemetry, zero shell strings",
+      "lines": "Unknown frontmatter fields are preserved byte for byte, git is invoked strictly as an argument list, and uninstalling removes UI without stranding a single note.",
+      "cta": "ARCHITECTURE ↗",
+      "url": "docs/architecture.md"
+    },
+    "plugin-phase-table": {
+      "type": "table",
+      "variant": "booktabs",
+      "caption": "TABLE 2 — DELIVERY STATE FROM DOCS/PHASES.MD · PRE-RELEASE",
+      "columns": [
+        { "label": "Phase", "style": "mono" },
+        { "label": "Scope", "style": "sans" },
+        { "label": "Current Tree", "style": "dim" },
+        { "label": "State", "align": "right", "style": "status" }
+      ],
+      "rows": [
+        [
+          "L0",
+          "Vault spec v1, architecture, brand kit & site",
+          "docs/spec.md · oakfall.app",
+          { "text": "DONE", "accent": "teal", "badge": true }
+        ],
+        [
+          "L1–L2",
+          "Importer v0.1, core, spec I/O, project registry",
+          "src/core/ · src/host/",
+          { "text": "ACTIVE", "accent": "cyan", "badge": true }
+        ],
+        [
+          "L3–L5, L7, N0",
+          "Snapshots, Binder, Inspector, Timeline, Map, Gall",
+          "6 packages in src/modules/",
+          { "text": "ACTIVE", "accent": "cyan", "badge": true }
+        ],
+        [
+          "L6, L8–L9",
+          "Research & Cast, templates, v1.0 listing",
+          "Planned after manuscript",
+          { "text": "PLANNED", "accent": "amber", "badge": true }
+        ]
+      ]
+    }
+  }
 }

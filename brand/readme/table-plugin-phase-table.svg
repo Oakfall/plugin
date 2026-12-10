@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="268" viewBox="0 0 860 268" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="267" rx="10" fill="#111a12" stroke="#29382a" stroke-opacity="0.55"/>
+  <g transform="translate(20, 16)">
+    <line x1="0" y1="0.75" x2="820" y2="0.75" stroke="#e6eee0" stroke-opacity="0.72" stroke-width="1.5"/>
+    <rect x="0" y="0" width="32" height="2" fill="#9cc78a"/>
+    <text x="0.0" y="24" text-anchor="start" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">PHASE</text>
+    <text x="149.0" y="24" text-anchor="start" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">SCOPE</text>
+    <text x="507.0" y="24" text-anchor="start" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">CURRENT TREE</text>
+    <text x="820.0" y="24" text-anchor="end" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">STATE</text>
+    <line x1="0" y1="35.5" x2="820" y2="35.5" stroke="#3d563f" stroke-width="1"/>
+    <text x="0.0" y="62" text-anchor="start" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">L0</text>
+    <text x="149.0" y="62" text-anchor="start" fill="#e6eee0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Vault spec v1, architecture, brand kit &amp; site</text>
+    <text x="507.0" y="62" text-anchor="start" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="400">docs/spec.md · oakfall.app</text>
+    <rect x="752.5" y="47.5" width="67" height="21" rx="10.5" fill="#1e2e1f" stroke="#29382a"/>
+    <text x="786.0" y="62" text-anchor="middle" fill="#9fd4a6" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">DONE</text>
+    <line x1="0" y1="78.5" x2="820" y2="78.5" stroke="#29382a" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="104" text-anchor="start" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">L1–L2</text>
+    <text x="149.0" y="104" text-anchor="start" fill="#e6eee0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Importer v0.1, core, spec I/O, project registry</text>
+    <text x="507.0" y="104" text-anchor="start" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="400">src/core/ · src/host/</text>
+    <rect x="752.5" y="89.5" width="67" height="21" rx="10.5" fill="#1e2e1f" stroke="#29382a"/>
+    <text x="786.0" y="104" text-anchor="middle" fill="#9cc78a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">ACTIVE</text>
+    <line x1="0" y1="120.5" x2="820" y2="120.5" stroke="#29382a" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="146" text-anchor="start" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">L3–L5, L7, N0</text>
+    <text x="149.0" y="146" text-anchor="start" fill="#e6eee0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Snapshots, Binder, Inspector, Timeline, Map, Gall</text>
+    <text x="507.0" y="146" text-anchor="start" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="400">6 packages in src/modules/</text>
+    <rect x="752.5" y="131.5" width="67" height="21" rx="10.5" fill="#1e2e1f" stroke="#29382a"/>
+    <text x="786.0" y="146" text-anchor="middle" fill="#9cc78a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">ACTIVE</text>
+    <line x1="0" y1="162.5" x2="820" y2="162.5" stroke="#29382a" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="188" text-anchor="start" fill="#e6eee0" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">L6, L8–L9</text>
+    <text x="149.0" y="188" text-anchor="start" fill="#e6eee0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Research &amp; Cast, templates, v1.0 listing</text>
+    <text x="507.0" y="188" text-anchor="start" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="400">Planned after manuscript</text>
+    <rect x="752.5" y="173.5" width="67" height="21" rx="10.5" fill="#1e2e1f" stroke="#29382a"/>
+    <text x="786.0" y="188" text-anchor="middle" fill="#c9b97a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">PLANNED</text>
+    <line x1="0" y1="204.75" x2="820" y2="204.75" stroke="#e6eee0" stroke-opacity="0.72" stroke-width="1.5"/>
+    <text x="0" y="226" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">TABLE 2 — DELIVERY STATE FROM DOCS/PHASES.MD · PRE-RELEASE</text>
+  </g>
+</svg>
